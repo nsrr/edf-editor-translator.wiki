@@ -90,16 +90,8 @@ The workflow for the EDFEditor is very flexible. In order to use the EDFEditor t
 * [EDF Validation](:pages_path:/1-14-validate-edf-files.md)
 * [Tool Help](:pages_path:/1-15-user-help.md)
 
-<div class="panel panel-default">
-  <div class="panel-body center">
-  <a href=":images_path:/edf-overview.png?inline=1">
-    <img src=":images_path:/edf-overview.png">
-  </a>
-  </div>
-  <div class="panel-footer">
-    <h3 class="panel-title">EDF Editor Workspace Overview</h3>
-  </div>
-</div>
+EDF Editor Workspace Overview
+![](https://sleepdata.org/tools/edf-editor-and-translator/images/edf-overview.png?inline=1)
 
 1. Menubar
 2. Toolbar
@@ -112,15 +104,3 @@ The workflow for the EDFEditor is very flexible. In order to use the EDFEditor t
 ### Contact Us
 
 If you have any problem about the tool or would like to contribute to the tool, please contact us by email: <support@sleepdata.org>.
-
-
-<hr class="soften" style="margin-top: 20px;margin-bottom: 20px;"/>
-
-<div class="center">
-  <div class="btn-group">
-    <a href=":pages_path:/1-11-selecting-files.md" class="btn btn-success">
-      Starting a new task
-      <span class="glyphicon glyphicon-chevron-right"></span>
-    </a>
-  </div>
-</div>
