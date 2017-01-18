@@ -1,5 +1,3 @@
-## Respironics
-
 Each PSG recorded by Respironics has two annotation files: one for scored events and one for sleep stage information.
 
 * Scored event file: in CSV format. Each line is one event
