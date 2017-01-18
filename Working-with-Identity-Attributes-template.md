@@ -1,5 +1,3 @@
-# Working with Identity Attributes template
-
 ## EDFHeader: Identity Attributes
 
 ### View Identity Attributes
