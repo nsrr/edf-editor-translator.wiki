@@ -1,4 +1,3 @@
-## Sandman
 Sandman exports annotations to files in text format. Each line is one scored event, including epoch number, event name, start time, duration, upper saturation level, low level and difference. Sleep stage is also consider one event. Wake: wake stage; NREM 1-4: sleep stage 1-4; REM: REM sleep
 
 ```
