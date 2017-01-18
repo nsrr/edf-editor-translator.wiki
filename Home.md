@@ -16,9 +16,9 @@ The latest compiled `edf-editor-translator.jar` can be downloaded on the [EDF Ed
 
 ### Tutorial
 
-- [Tutorial 1 - EDF Editor](:pages_path:/1-10-edf-editor.md)
+- [Tutorial 1 - EDF Editor](https://github.com/nsrr/edf-editor-translator/wiki/1-10-edf-editor.md)
 
-- [Tutorial 2 - EDF Annotation Translator](:pages_path:/2-10-edf-annotation-translator.md)
+- [Tutorial 2 - EDF Annotation Translator](https://github.com/nsrr/edf-editor-translator/wiki/2-10-edf-annotation-translator.md)
 
 
 ### Contact Us
