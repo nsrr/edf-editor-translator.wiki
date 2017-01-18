@@ -1,7 +1,4 @@
-## Embla
-
 Embla RemLogic 1.2 uses XML file format for annotation files and consists of the following sections.
-
 
 ### Event Types
 
