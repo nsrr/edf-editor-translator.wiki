@@ -1,5 +1,3 @@
-# Starting a new task
-
 ## Selecting Files
 
 * Upon launching the EDF Editor the user is presented with the Main Window. In order to continue the user must select EDF files. This can be accomplished by selecting the menu item `File > New Task` or by clicking the `Select EDF files` icon.
