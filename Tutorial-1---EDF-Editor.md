@@ -1,5 +1,3 @@
-## Tutorial 1 - EDF Editor
-
 ## Introduction
 The PhysioMIMI EDF Editor is designed to facilitate the de-identification and normalization of signal data files saved in European Data Format (EDF).  While Polysomnography (PSG) data is collected using a variety of software packages that each store data in a proprietary format, most vendors provide utilities to export raw signal data to EDF.
 
