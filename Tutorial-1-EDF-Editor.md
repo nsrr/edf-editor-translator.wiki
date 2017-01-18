@@ -88,7 +88,7 @@ The workflow for the EDFEditor is very flexible. In order to use the EDFEditor t
 * [Working with Identity Attributes template](https://github.com/nsrr/edf-editor-translator/wiki/Working-with-Identity-Attributes-template)
 * [Working with Signal Attributes template](https://github.com/nsrr/edf-editor-translator/wiki/Working-with-Signal-Attributes-template)
 * [EDF Validation](https://github.com/nsrr/edf-editor-translator/wiki/EDF-Validation)
-* [Tool Help](:pages_path:/1-15-user-help.md)
+* [Tool Help](https://github.com/nsrr/edf-editor-translator/wiki/Tool-Help)
 
 EDF Editor Workspace Overview
 ![](https://sleepdata.org/tools/edf-editor-and-translator/images/edf-overview.png)
