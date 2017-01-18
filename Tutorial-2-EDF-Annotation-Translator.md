@@ -4,10 +4,10 @@ This tool aims at converting annotation files from vendor-specific formats to a 
 
 This Annotation translator supports annotation files from four vendors:
 
-* [Compumedics](:pages_path:/2-11-compumedics-format.md)
-* [Embla](:pages_path:/2-12-embla-format.md)
-* [Respironics](:pages_path:/2-13-respironics-format.md)
-* [Sandman](:pages_path:/2-14-sandman-format.md)
+* [Compumedics](https://github.com/nsrr/edf-editor-translator/wiki/Compumedics-Annotation-Format)
+* [Embla](https://github.com/nsrr/edf-editor-translator/wiki/Embla-Format)
+* [Respironics](https://github.com/nsrr/edf-editor-translator/wiki/Respironics-Format)
+* [Sandman](https://github.com/nsrr/edf-editor-translator/wiki/Sandman-Format)
 
 ### System requirements
 
@@ -40,27 +40,11 @@ Canonical Data Dictionary (CDD) helps resolve semantic heterogeneity in signal d
 
 The annotation translator tool provides mapping files to configure mapping of vendor-specific events to the CDD terminology. Compumedics and Embla vendor mappings to CDD are shown below.
 
-<div class="panel panel-default">
-    <div class="panel-body center">
-    <a href=":images_path:/compumedics_mapping.png?inline=1">
-      <img src=":images_path:/compumedics_mapping.png">
-    </a>
-    </div>
-    <div class="panel-footer">
-      <h3 class="panel-title">Compumedics Event Mappings to CDD</h3>
-    </div>
-</div>
+Compumedics Event Mappings to CDD
+![](https://sleepdata.org/tools/edf-editor-and-translator/images/compumedics_mapping.png)
     
-<div class="panel panel-default">
-    <div class="panel-body center">
-    <a href=":images_path:/embla_mapping.png?inline=1">
-      <img src=":images_path:/embla_mapping.png">
-    </a>
-    </div>
-    <div class="panel-footer">
-      <h3 class="panel-title">Embla Event Mappings to CDD</h3>
-    </div>
-</div>
+Embla Event Mappings to CDD
+![](https://sleepdata.org/tools/edf-editor-and-translator/images/embla_mapping.png)
 
 The original XML files exported from different vendor software are translated to a standarized XML based annotation file with CDD terminology. For instance, the desaturation event of Embla, Compumedics and translated XML are shown below to demonstrate the translation process.
 
@@ -178,15 +162,8 @@ Access EDF-Translator:
 1. Open the EDF-Editor first.
 2. Click the `Tools` on the top menu, point to the arrow next to 'EDF Annotation Translator' and then click to start the EDF-Translator up.
 
-  <div class="panel panel-default">
-    <div class="panel-body center">
-    <a href=":images_path:/launch-edf-anntran.png?inline=1">
-      <img src=":images_path:/launch-edf-anntran.png">
-    </a>
-    </div>
-    <div class="panel-footer">
-      <h3 class="panel-title">Launch EDF Annotation Translator Tool</h3>
-    </div></div>
+Launch EDF Annotation Translator Tool
+![](https://sleepdata.org/tools/edf-editor-and-translator/images/launch-edf-anntran.png)
 
 #### Parameter Settings for EDF Translation
 
@@ -194,27 +171,13 @@ Users specify where the vendor-specific mapping file, and EDF, Annotation, Stage
 
 1. All settings start with vendor selection. Users need to select one out of four vendors (including Embla, Compumedics, Respironics, Sandman) from the dropdown list.
 
-  <div class="panel panel-default">
-    <div class="panel-body center">
-    <a href=":images_path:/vendor-selection.png?inline=1">
-      <img src=":images_path:/vendor-selection.png">
-    </a>
-    </div>
-    <div class="panel-footer">
-      <h3 class="panel-title">Selection of Vendor Format</h3>
-    </div></div>
+Selection of Vendor Format
+![](https://sleepdata.org/tools/edf-editor-and-translator/images/vendor-selection.png)
 
 2. Having chosen a vendor, all other fields are enabled to fill with. Users are asked to specify the location of  vendor-specific mapping file, and input directories of EDF, Annotation and Stage files, respecively. All EDF files contained in the chosen folder and its nested sub-folders will be shown on the box of 'List of EDF files'.  Note that, the EDF-Translator assumes that the Annotation and Stage files  corresponding to EDF files should have the exactly same file name and sub-folder path as EDF files but different extensions. Note that the field of 'input-directory of Stage files' is enabled only if user select Respironics as vendor from the dropdown list.
 
-  <div class="panel panel-default">
-    <div class="panel-body center">
-    <a href=":images_path:/input-parameters-selection.png?inline=1">
-      <img src=":images_path:/input-parameters-selection.png">
-    </a>
-    </div>
-    <div class="panel-footer">
-      <h3 class="panel-title">Selection of Input Parameters</h3>
-    </div></div>
+Selection of Input Parameters
+![](https://sleepdata.org/tools/edf-editor-and-translator/images/input-parameters-selection.png)
 
 3. Users then are asked to specify the output-directory of translated files and to design the name pattern for the translated files. Users may include Vender name, Data and Time as suggested into part of translated filename; users may also give any name of their interest. An example filename will shown immediately below the name design panel. Please do not include '[EdfName]', '[Vendor]', '[Date]' and '[Time]' into filename since they are reserved by EDF-Translator.
 
@@ -222,41 +185,20 @@ Users specify where the vendor-specific mapping file, and EDF, Annotation, Stage
 
 5. Click the button 'Convert' to conduct EDF translation. This process may take some times when the number of EDF files become huge. A list of the translated/generated files will be shown in the box of 'List of Output files'. Any successful and failed message with regard to parameter settings and EDF translation will be shown in the 'Quick Log Viewer' at the bottom
 
-  <div class="panel panel-default">
-    <div class="panel-body center">
-    <a href=":images_path:/translation-output.png?inline=1">
-      <img src=":images_path:/translation-output.png">
-    </a>
-    </div>
-    <div class="panel-footer">
-      <h3 class="panel-title">Translation Output</h3>
-    </div></div>
+Translation Output
+![](https://sleepdata.org/tools/edf-editor-and-translator/images/translation-output.png)
 
 #### Examination of Translated Files and Log History
 
 1. Users can examine the translated file by clicking filename of the interest in the box of 'List of Output files'. The content of translated file will be shown in a separate tab
 
-  <div class="panel panel-default">
-    <div class="panel-body center">
-    <a href=":images_path:/view-translated-files.png?inline=1">
-      <img src=":images_path:/view-translated-files.png">
-    </a>
-    </div>
-    <div class="panel-footer">
-      <h3 class="panel-title">View Translated Files</h3>
-    </div></div>
+View Translated Files
+![](https://sleepdata.org/tools/edf-editor-and-translator/images/view-translated-files.png)
 
 2. A complete log can be read in the tab of 'Complete Log Viewer' which records the running events of EDF-Translator in the history
 
-  <div class="panel panel-default">
-    <div class="panel-body center">
-    <a href=":images_path:/view-logs.png?inline=1">
-      <img src=":images_path:/view-logs.png">
-    </a>
-    </div>
-    <div class="panel-footer">
-      <h3 class="panel-title">Log Viewer</h3>
-    </div></div>
+Log Viewer
+![](https://sleepdata.org/tools/edf-editor-and-translator/images/view-logs.png)
 
 ### Contact Us
 
