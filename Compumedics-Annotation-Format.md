@@ -1,5 +1,3 @@
-### Compumedics Annotation Format
-
 Compumedics uses XML for annotation file format that includes five sections:
 
 * Epoch length in seconds, normally 30 seconds
