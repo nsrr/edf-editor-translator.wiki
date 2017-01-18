@@ -1,5 +1,3 @@
-# Working with Signal Attributes template
-
 ## EDFHeader: Signal Attributes
 
 ### View Signal Attributes
