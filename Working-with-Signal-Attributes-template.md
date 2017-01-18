@@ -6,16 +6,8 @@
 
 * Signal attributes are displayed as a grid with the channels as rows and the attributes as columns. The width of columns can be adjusted by clicking and dragging the column heading boundaries.
 
-<div class="panel panel-default">
-  <div class="panel-body center">
-  <a href=":images_path:/edf-signal.png?inline=1">
-    <img src=":images_path:/edf-signal.png">
-  </a>
-  </div>
-  <div class="panel-footer">
-    <h3 class="panel-title">EDF Signal Attributes</h3>
-  </div>
-</div>
+EDF Signal Attributes
+![](https://sleepdata.org/tools/edf-editor-and-translator/images/edf-signal.png)
 
 ### Edit Signal Attributes
 
@@ -28,15 +20,9 @@
   * A currently open template file can be selected from the list, or the user can browse for an existing template file. The files to which the template will be applied can be configured by selecting and deselecting individual files.
   * Because the application of a template edits every selected file, it is important that these templates be properly configured (see [[#EDFHeader: Configuring Signal Attribute Templates]]).
 
-  <div class="panel panel-default">
-    <div class="panel-body center">
-    <a href=":images_path:/edf-apply-signal.png?inline=1">
-      <img src=":images_path:/edf-apply-signal.png">
-    </a>
-    </div>
-    <div class="panel-footer">
-      <h3 class="panel-title">Applying Signal Attributes</h3>
-    </div></div>
+Applying Signal Attributes
+![](https://sleepdata.org/tools/edf-editor-and-translator/images/edf-apply-signal.png)
+
 
 3. Undo Changes
   * Before changes are saved to the files they can be undone by selecting the `Edit > Undo` menu item or clicking the undo taskbar icon. This will restore the value before the last edit.
@@ -59,16 +45,8 @@ The current version of the EDF Editor now contains an additional column for a co
 
 Signal Template files are ASCII-based files saved with the extension `.esa` (EDF Signal Attributes).
 
-<div class="panel panel-default">
-  <div class="panel-body center">
-  <a href=":images_path:/edf-signal-template.png?inline=1">
-    <img src=":images_path:/edf-signal-template.png">
-  </a>
-  </div>
-  <div class="panel-footer">
-    <h3 class="panel-title">EDF Signal Attributes Template</h3>
-  </div>
-</div>
+EDF Signal Attributes Template
+![](https://sleepdata.org/tools/edf-editor-and-translator/images/edf-signal-template.png)
 
 1. Open Existing Template
   * An existing template file can be selected for editing by selecting the `Template > Open Signal Template` menu item and browsing for the appropriate file on the disk.
@@ -84,16 +62,8 @@ Signal Template files are ASCII-based files saved with the extension `.esa` (EDF
 
 ### EDFHeader: Transducer Label Expression Builder
 
-<div class="panel panel-default">
-  <div class="panel-body center">
-  <a href=":images_path:/edf-transducer.png?inline=1">
-    <img src=":images_path:/edf-transducer.png">
-  </a>
-  </div>
-  <div class="panel-footer">
-    <h3 class="panel-title">Transducer Label Expression Builder</h3>
-  </div>
-</div>
+Transducer Label Expression Builder
+![](https://sleepdata.org/tools/edf-editor-and-translator/images/edf-transducer.png)
 
 The Transducer Type field will be used to hold a standardized signal type name, which is a combination of a procedure, a device, a location (when applicable), and a reference location (when applicable). To facilitate creating these standard signal types, a Create Transducer Label expression builder has been built into the editor. The builder is launched by clicking on the Transducer Type field in the Signal Attributes grid.
 
@@ -122,18 +92,3 @@ Currently the following procedures with their associated devices and locations a
 |  Respiratory Effort          |  Impedance Belt<br>Inductance Belt<br>Piezoelectric Belt<br>Strain Guage  |  Abdomen<br>Chest<br>SUM of Chest and Abdomen  |
 |  Respiratory Flow            |  CPAP Mask<br>Expired Carbon Dioxide<br>Intranasal Pressure Transducer<br>Nasal Cannula<br>Pneumotachometer<br>Thermistor<br>Thermocouple  |  Mouth<br>Mouth / Nose<br>Nose  |
 |  Snoring                     |  Microphone<br>Technician Observation                                  |                           |
-
-<hr class="soften" style="margin-top: 20px;margin-bottom: 20px;"/>
-
-<div class="center">
-  <div class="btn-group">
-    <a href=":pages_path:/1-12-identity-attribute-template.md" class="btn btn-default">
-      <span class="glyphicon glyphicon-chevron-left"></span>
-      Working with Identity Attributes template
-    </a>
-    <a href=":pages_path:/1-14-validate-edf-files.md" class="btn btn-success">
-      EDF Validation
-      <span class="glyphicon glyphicon-chevron-right"></span>
-    </a>
-  </div>
-</div>
