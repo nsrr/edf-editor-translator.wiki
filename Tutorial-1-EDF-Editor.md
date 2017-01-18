@@ -87,7 +87,7 @@ The workflow for the EDFEditor is very flexible. In order to use the EDFEditor t
 * [Starting a new task](https://github.com/nsrr/edf-editor-translator/wiki/Starting-a-new-task)
 * [Working with Identity Attributes template](https://github.com/nsrr/edf-editor-translator/wiki/Working-with-Identity-Attributes-template)
 * [Working with Signal Attributes template](https://github.com/nsrr/edf-editor-translator/wiki/Working-with-Signal-Attributes-template)
-* [EDF Validation](:pages_path:/1-14-validate-edf-files.md)
+* [EDF Validation](https://github.com/nsrr/edf-editor-translator/wiki/EDF-Validation)
 * [Tool Help](:pages_path:/1-15-user-help.md)
 
 EDF Editor Workspace Overview
