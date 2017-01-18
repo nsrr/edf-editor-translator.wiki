@@ -1,5 +1,3 @@
-## Tutorial 2 - EDF Annotation Translator
-
 ### Overview
 Annotation files contain information about scored events during a sleep study. Each polysomnography recording vendor uses a different file format for annotation files. Also, each sleep laboratory employs its own event names for those events. For example, an obstructive apnea sleep event can be called as obstructive apnea, OA, or obstructive apnea event.
 This tool aims at converting annotation files from vendor-specific formats to a standardized XML format and from lab-specific event names to concepts in NSRR Common Data Dictionary (CDD) developed as part of the NSRR project. CDD is an extension of the Sleep Domain Ontology (SDO) which was developed as part of the Physiomimi project.
