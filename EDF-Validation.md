@@ -1,5 +1,3 @@
-# EDF Validation
-
 As defined in EDF Specification (http://www.edfplus.info/specs/edf.html), below is the digital format of the header record (upper block, ascii's only) and of each subsequent data record (lower block, integers only). Note that each one of the ns signals is characterized separately in the header.
 
 | Description in EDF                        |    EDF Validation Rules                                |
