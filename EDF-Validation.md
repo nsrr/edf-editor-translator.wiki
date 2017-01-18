@@ -29,252 +29,108 @@ As defined in EDF Specification (http://www.edfplus.info/specs/edf.html), below 
 ### Selecting EDF File(s) via “Starting a new task” inside EDF-Editor.
 Upon launching the EDF Editor the user is presented with the Main Window. In order to continue the user must select EDF file(s). This can be done by selecting the menu item File >> New Task or by clicking the Select EDF files icon.
 
-<div class="panel panel-default">
-  <div class="panel-body center">
-  <a href=":images_path:/select-new-task.png?inline=1">
-    <img src=":images_path:/select-new-task.png">
-  </a>
-  </div>
-  <div class="panel-footer">
-    <h3 class="panel-title">File: Select New Task</h3>
-  </div>
-</div>
+File: Select New Task
+![](https://sleepdata.org/tools/edf-editor-and-translator/images/select-new-task.png)
 
-<br>
 ###  Launching “Find EDF Header Errors” inside EDF-Editor.
 EDF Validation Tool can be invoked by selecting the menu item Tools >> Find EDF Header Errors icon.
 
-<div class="panel panel-default">
-  <div class="panel-body center">
-  <a href=":images_path:/select-find-errors?inline=1">
-    <img src=":images_path:/select-find-errors.png">
-  </a>
-  </div>
-  <div class="panel-footer">
-    <h3 class="panel-title">Tools: Select Find EDF Header Errors</h3>
-  </div>
-</div>
+Tools: Select Find EDF Header Errors
+![](https://sleepdata.org/tools/edf-editor-and-translator/images/select-find-errors.png)
 
-<br>
 ### Visually examining the found errors.
 *	The found error messages are shown in the “Log and Incompliance area” of EDF-Editor.  Another copy of the same error messages will be recorded into the error log file.
 *	For every error message, the validator gives detailed information including (1) type of examination (EIA or ESA), (2) description of error, (3) path and name of erroneous EDF file, and (4) location (with row and column numbers) of the error in EDF table.
 *	User may point to and click on the arrow on every error message, and then corresponding EDF file is opened and erroneous locations is highlighted.
 *	A brief explaination to the errors shown in the following figure.
 
-<div class="panel panel-default">
-  <div class="panel-body center">
-  <a href=":images_path:/list-header-errors.png?inline=1">
-    <img src=":images_path:/list-header-errors.png">
-  </a>
-  </div>
-  <div class="panel-footer">
-    <h3 class="panel-title">Tools: View Header Incompliances to EDF Specification</h3>
-  </div>
-</div>
+Tools: View Header Incompliances to EDF Specification
+![](https://sleepdata.org/tools/edf-editor-and-translator/images/list-header-errors.png)
 
-
-<br>
 ### Illustration of EDF Header Incompliances 
 
-<div class="panel panel-default">
-  <div class="panel-body center">
-  <a href=":images_path:/identity-header-errors.png?inline=1">
-    <img src=":images_path:/identity-header-errors.png">
-  </a>
-  </div>
-  <div class="panel-footer">
-    <h3 class="panel-title">Incorrect DateTime Format</h3>
-  </div>
-</div>
+
+Incorrect DateTime Format
+![](https://sleepdata.org/tools/edf-editor-and-translator/images/identity-header-errors.png)
+
 
 | Error Message	| [Row: 1, Col: 5] EDF Header: Date should follow the format of dd.mm.yy.            |
 |:--------------|:-----------------------------------------------------------------------------------|
 | Explanations	| The separator for date and time must be dot (“.”). [Refer to validation rule #D.4] |
 
-<br> <br>
-
-<div class="panel panel-default">
-  <div class="panel-body center">
-  <a href=":images_path:/empty-label-field.png?inline=1">
-    <img src=":images_path:/empty-label-field.png">
-  </a>
-  </div>
-  <div class="panel-footer">
-    <h3 class="panel-title">Empty Signal Label Field</h3>
-  </div>
-</div>
+Empty Signal Label Field
+![](https://sleepdata.org/tools/edf-editor-and-translator/images/empty-label-field.png)
 
 | Error Messages | [Row: 5, Col: 1] Signal Header: Cannot be empty field    |
 |:---------------|:---------------------------------------------------------|
 | Explanations	 | [Refer to validation rule # K.3]                         |
 
-<br> <br>
+Duplicate Signal Labels
+![](https://sleepdata.org/tools/edf-editor-and-translator/images/duplicate-label-field.png)
 
-<div class="panel panel-default">
-  <div class="panel-body center">
-  <a href=":images_path:/duplicate-label-field.png?inline=1">
-    <img src=":images_path:/duplicate-label-field.png">
-  </a>
-  </div>
-  <div class="panel-footer">
-    <h3 class="panel-title">Duplicate Signal Labels</h3>
-  </div>
-</div>
 
 | Error Messages	   | [Row: 6, Col: 1] Signal Header: Duplicated labels at row 6, 7 |
 |:-------------------|:--------------------------------------------------------------|
 | Explanations	     | Single label must be unique. [Refer to validation rule #K.2]  |
 
-<br> <br>
+Invalid Digital Min and Max Data Format
+![](https://sleepdata.org/tools/edf-editor-and-translator/images/invalid-data-format-dig.png)
 
-<div class="panel panel-default">
-  <div class="panel-body center">
-  <a href=":images_path:/invalid-data-format-dig.png?inline=1">
-    <img src=":images_path:/invalid-data-format-dig.png">
-  </a>
-  </div>
-  <div class="panel-footer">
-    <h3 class="panel-title">Invalid Digital Min and Max Data Format</h3>
-  </div>
-</div>
 
 | Error Messages	   | [Row: 7, Col: 6] Signal Header: Digital minimum should be an integer <br> [Row: 8, Col: 6] Signal Header: Digital minimum should be an integer |
 |:-------------------|:------------------------------------------------------------------------------|
 | Explanations	     | Digital minimum(maximum) must be an integer. [Refer to validation rule #P.2]  |
 
-<br> <br>
-
-<div class="panel panel-default">
-  <div class="panel-body center">
-  <a href=":images_path:/invalid-data-format-phy.png?inline=1">
-    <img src=":images_path:/invalid-data-format-phy.png">
-  </a>
-  </div>
-  <div class="panel-footer">
-    <h3 class="panel-title">Invalid Physical Min and Max Data Format</h3>
-  </div>
-</div>
+Invalid Physical Min and Max Data Format
+![](https://sleepdata.org/tools/edf-editor-and-translator/images/invalid-data-format-phy.png)
 
 | Error Messages	   | [Row: 10, Col: 4] Signal Header: Physical minimum should be a floating point number <br> [Row: 10, Col: 5] Signal Header: Physical maximum should be a floating point number                  |
 |:-------------------|:------------------------------------------------------------------------------|
 | Explanations	     | [Refer to validation rule # N.2 & O.2]                                        |
 
-<br> <br>
+Incorrect non-ascii character in field
+![](https://sleepdata.org/tools/edf-editor-and-translator/images/non-ascii-field.png)
 
-<div class="panel panel-default">
-  <div class="panel-body center">
-  <a href=":images_path:/non-ascii-field.png?inline=1">
-    <img src=":images_path:/non-ascii-field.png">
-  </a>
-  </div>
-  <div class="panel-footer">
-    <h3 class="panel-title">Incorrect non-ascii character in field</h3>
-  </div>
-</div>
 
 | Error Messages	   | [Row: 11, Col: 4] Signal Header: Non-Ascii character in signal                |
 |:-------------------|:------------------------------------------------------------------------------|
 | Explanations	     | All fields must contain only ASCII characters. [Refer to validation rule #N.1]|
 
-<br> <br>
-
-<div class="panel panel-default">
-  <div class="panel-body center">
-  <a href=":images_path:/phy-min-max-equal.png?inline=1">
-    <img src=":images_path:/phy-min-max-equal.png">
-  </a>
-  </div>
-  <div class="panel-footer">
-    <h3 class="panel-title">Physical Minimum and Maximum cannot be equal</h3>
-  </div>
-</div>
+Physical Minimum and Maximum cannot be equal
+![](https://sleepdata.org/tools/edf-editor-and-translator/images/phy-min-max-equal.png)
 
 | Error Messages	   |[Row: 12, Col: 5] Signal Header: Physical maximum cannot equal to physical minimum |
 |:-------------------|:----------------------------------------------------------------------------------|
 | Explanations	     | [Refer to validation rule # O.3]                                                  |
 
-<br> <br>
+Field Values not in allowable range
+![](https://sleepdata.org/tools/edf-editor-and-translator/images/value-out-of-range.png)
 
-<div class="panel panel-default">
-  <div class="panel-body center">
-  <a href=":images_path:/value-out-of-range?inline=1">
-    <img src=":images_path:/value-out-of-range.png">
-  </a>
-  </div>
-  <div class="panel-footer">
-    <h3 class="panel-title">Field Values not in allowable range</h3>
-  </div>
-</div>
 
 | Error Messages	   |[Row: 12, Col: 6] Signal Header: Digital integer should be in the range of [-32768, 32767] <br> [Row: 12, Col: 7] Signal Header: Digital integer should be in the range of [-32768, 32767] |
 |:-------------------|:----------------------------------------------------------------------------------|
 | Explanations	     | [Refer to validation rule # P.3 & Q.3]                                            | 
 
-<br> <br>
+Digital Minimum and Maximum cannot be equal
+![](https://sleepdata.org/tools/edf-editor-and-translator/images/dig-min-max-equal.png)
 
-<div class="panel panel-default">
-  <div class="panel-body center">
-  <a href=":images_path:/dig-min-max-equal.png?inline=1">
-    <img src=":images_path:/dig-min-max-equal.png">
-  </a>
-  </div>
-  <div class="panel-footer">
-    <h3 class="panel-title">Digital Minimum and Maximum cannot be equal</h3>
-  </div>
-</div>
 
 | Error Messages	   |[Row: 12, Col: 7] Signal Header: Digital maximum cannot equal to digital minimum   |
 |:-------------------|:----------------------------------------------------------------------------------|
 | Explanations	     | [Refer to validation rule # Q.6]                                                  |
-
-<br> <br>
 
 ## Edit/Fix EDF Validation Errors  
 
 ### Launching “Fix EDF Header Errors” inside EDF-Editor.
 * It can be invoked by selecting the menu item Tools >> Fix EDF Header Errors icon.
 
-<div class="panel panel-default">
-  <div class="panel-body center">
-  <a href=":images_path:/select-fix-errors.png?inline=1">
-    <img src=":images_path:/select-fix-errors.png">
-  </a>
-  </div>
-  <div class="panel-footer">
-    <h3 class="panel-title">Fix EDF Validation Errors</h3>
-  </div>
-</div>
-
-<br>
+Fix EDF Validation Errors
+![](https://sleepdata.org/tools/edf-editor-and-translator/images/select-fix-errors.png)
 
 ### Parameter Settings for EDF Error Fix Component
 * User specify what kind of errors and which EDF files should be fixed using the Error Fix Component.
 * Having parameters set, user click the button ‘Apply Error-fixes’ to correct errors in the selected EDF files. A complete list of error-fix messages will be recorded into the log file.
 * “Swap Physical Max/min” will swap 'Physical maximum' and 'Physical minimum' for negative amplifier gain scenario. In this case, the physical maximum is smaller than physical minimum. http://www.edfplus.info/specs/edfplus.html [item 5].
 
-<div class="panel panel-default">
-  <div class="panel-body center">
-  <a href=":images_path:/parameters-for-fix.png?inline=1">
-    <img src=":images_path:/parameters-for-fix.png">
-  </a>
-  </div>
-  <div class="panel-footer">
-    <h3 class="panel-title">Parameter Selection for EDF Error Fix Component</h3>
-  </div>
-</div>
-
-<hr class="soften" style="margin-top: 20px;margin-bottom: 20px;"/>
-
-<div class="center">
-  <div class="btn-group">
-    <a href=":pages_path:/1-13-signal-attribute-template.md" class="btn btn-default">
-      <span class="glyphicon glyphicon-chevron-left"></span>
-      Working with Signal Attributes template
-    </a>
-    <a href=":pages_path:/1-15-user-help.md" class="btn btn-success">
-      Tool Help
-      <span class="glyphicon glyphicon-chevron-right"></span>
-    </a>
-  </div>
-</div>
+Parameter Selection for EDF Error Fix Component
+![](https://sleepdata.org/tools/edf-editor-and-translator/images/parameters-for-fix.png)
