@@ -91,7 +91,7 @@ The workflow for the EDFEditor is very flexible. In order to use the EDFEditor t
 * [Tool Help](https://github.com/nsrr/edf-editor-translator/wiki/Tool-Help)
 
 EDF Editor Workspace Overview
-![](https://sleepdata.org/tools/edf-editor-and-translator/images/edf-overview.png)
+![](https://sleepdata.org/image/alB7bL)
 
 1. Menubar
 2. Toolbar
