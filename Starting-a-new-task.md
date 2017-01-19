@@ -6,8 +6,8 @@
   * By Directory: Navigate to the appropriate directory and select the directory. All EDF files in that directory and all EDF files in its subdirectories (1 level deep) will be opened.
   * By File Selections: Navigate to the appropriate directory and selecting one or more files. The shift and ctrl keys can be used with the mouse in order to select multiple files.
 
-Selecting EDF Files
-![](https://sleepdata.org/tools/edf-editor-and-translator/images/edf-selection.png)
+**Selecting EDF Files**
+![](https://sleepdata.org/image/1nrJgn)
 
 * When the desired files are selected the user clicks Open to continue.
 * Once files are selected the input and output directories, as well as the number of files selected, are displayed on the bottom of the main window.
