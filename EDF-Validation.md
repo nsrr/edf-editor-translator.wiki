@@ -23,81 +23,80 @@ As defined in EDF Specification (http://www.edfplus.info/specs/edf.html), below 
 | ns * nr of samples in each data record	     | (S.1) check for ascii <br> (S.2) is an integer <br> (S.3) is greater than 0 <br> (S.4) cannot be empty fieldcd in |
 | ns * 32 ascii : ns * reserved	               | (T.1) check for ascii <br> (T.2) can be empty field |
 
-<br>
 ## Usage of “EDF Format Validator”
 
 ### Selecting EDF File(s) via “Starting a new task” inside EDF-Editor.
 Upon launching the EDF Editor the user is presented with the Main Window. In order to continue the user must select EDF file(s). This can be done by selecting the menu item File >> New Task or by clicking the Select EDF files icon.
 
-File: Select New Task
-![](https://sleepdata.org/tools/edf-editor-and-translator/images/select-new-task.png)
+**File: Select New Task**
+![](https://sleepdata.org/image/Ye7zbj)
 
 ###  Launching “Find EDF Header Errors” inside EDF-Editor.
 EDF Validation Tool can be invoked by selecting the menu item Tools >> Find EDF Header Errors icon.
 
-Tools: Select Find EDF Header Errors
-![](https://sleepdata.org/tools/edf-editor-and-translator/images/select-find-errors.png)
+**Tools: Select Find EDF Header Errors**
+![](https://sleepdata.org/image/Dezxl0)
 
 ### Visually examining the found errors.
 *	The found error messages are shown in the “Log and Incompliance area” of EDF-Editor.  Another copy of the same error messages will be recorded into the error log file.
 *	For every error message, the validator gives detailed information including (1) type of examination (EIA or ESA), (2) description of error, (3) path and name of erroneous EDF file, and (4) location (with row and column numbers) of the error in EDF table.
 *	User may point to and click on the arrow on every error message, and then corresponding EDF file is opened and erroneous locations is highlighted.
-*	A brief explaination to the errors shown in the following figure.
+*	A brief explanation to the errors shown in the following figure.
 
-Tools: View Header Incompliances to EDF Specification
-![](https://sleepdata.org/tools/edf-editor-and-translator/images/list-header-errors.png)
+**Tools: View Header Incompliances to EDF Specification**
+![](https://sleepdata.org/image/6eYPbY)
 
 ### Illustration of EDF Header Incompliances 
 
 
-Incorrect DateTime Format
-![](https://sleepdata.org/tools/edf-editor-and-translator/images/identity-header-errors.png)
+**Incorrect DateTime Format**
+![](https://sleepdata.org/image/6lj1nP)
 
 
 | Error Message	| [Row: 1, Col: 5] EDF Header: Date should follow the format of dd.mm.yy.            |
 |:--------------|:-----------------------------------------------------------------------------------|
 | Explanations	| The separator for date and time must be dot (“.”). [Refer to validation rule #D.4] |
 
-Empty Signal Label Field
-![](https://sleepdata.org/tools/edf-editor-and-translator/images/empty-label-field.png)
+**Empty Signal Label Field**
+![](https://sleepdata.org/image/Gndpn2)
 
 | Error Messages | [Row: 5, Col: 1] Signal Header: Cannot be empty field    |
 |:---------------|:---------------------------------------------------------|
 | Explanations	 | [Refer to validation rule # K.3]                         |
 
-Duplicate Signal Labels
-![](https://sleepdata.org/tools/edf-editor-and-translator/images/duplicate-label-field.png)
+**Duplicate Signal Labels**
+![](https://sleepdata.org/image/2bEQb7)
 
 
 | Error Messages	   | [Row: 6, Col: 1] Signal Header: Duplicated labels at row 6, 7 |
 |:-------------------|:--------------------------------------------------------------|
 | Explanations	     | Single label must be unique. [Refer to validation rule #K.2]  |
 
-Invalid Digital Min and Max Data Format
-![](https://sleepdata.org/tools/edf-editor-and-translator/images/invalid-data-format-dig.png)
+**Invalid Digital Min and Max Data Format**
+![](https://sleepdata.org/image/XnvN9n)
 
 
 | Error Messages	   | [Row: 7, Col: 6] Signal Header: Digital minimum should be an integer <br> [Row: 8, Col: 6] Signal Header: Digital minimum should be an integer |
 |:-------------------|:------------------------------------------------------------------------------|
 | Explanations	     | Digital minimum(maximum) must be an integer. [Refer to validation rule #P.2]  |
 
-Invalid Physical Min and Max Data Format
-![](https://sleepdata.org/tools/edf-editor-and-translator/images/invalid-data-format-phy.png)
+**Invalid Physical Min and Max Data Format**
+![](https://sleepdata.org/image/De022l)
 
 | Error Messages	   | [Row: 10, Col: 4] Signal Header: Physical minimum should be a floating point number <br> [Row: 10, Col: 5] Signal Header: Physical maximum should be a floating point number                  |
 |:-------------------|:------------------------------------------------------------------------------|
 | Explanations	     | [Refer to validation rule # N.2 & O.2]                                        |
 
-Incorrect non-ascii character in field
-![](https://sleepdata.org/tools/edf-editor-and-translator/images/non-ascii-field.png)
+**Incorrect non-ascii character in field**
+![](https://sleepdata.org/image/Lb2mwl)
 
 
 | Error Messages	   | [Row: 11, Col: 4] Signal Header: Non-Ascii character in signal                |
 |:-------------------|:------------------------------------------------------------------------------|
 | Explanations	     | All fields must contain only ASCII characters. [Refer to validation rule #N.1]|
 
-Physical Minimum and Maximum cannot be equal
-![](https://sleepdata.org/tools/edf-editor-and-translator/images/phy-min-max-equal.png)
+**Physical Minimum and Maximum cannot be equal**
+![](https://sleepdata.org/image/XbyoMn)
 
 | Error Messages	   |[Row: 12, Col: 5] Signal Header: Physical maximum cannot equal to physical minimum |
 |:-------------------|:----------------------------------------------------------------------------------|
