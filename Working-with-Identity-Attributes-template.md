@@ -5,8 +5,8 @@
 * The Identity Attributes for all opened EDF files can be viewed by clicking the Identity attributes tab in the Data Workspace.
 * Identity attributes are displayed as a grid with the files as rows and the attributes as columns. The width of columns can be adjusted by clicking and dragging the column heading boundaries.
 
-EDF Identity Attributes
-![](https://sleepdata.org/tools/edf-editor-and-translator/images/edf-identity.png)
+**EDF Identity Attributes**
+![](https://sleepdata.org/image/3ekvAb)
 
 ### Edit Identity Attributes
 
@@ -18,8 +18,8 @@ EDF Identity Attributes
   * A currently open template file can be selected from the list, or the user can browse for an existing template file. The files to which the template will be applied can be configured by selecting and deselecting individual files.
   * Because the application of a template edits every selected file, it is important that these templates be properly configured (see Configuring Identity Attribute Templates section).
 
-Applying Identity Attributes
-![](https://sleepdata.org/tools/edf-editor-and-translator/images/edf-apply-identity.png)
+**Applying Identity Attributes**
+![](https://sleepdata.org/image/dlxDdl)
 
 3. Undo Changes:
   * Before changes are saved to the files they can be undone by selecting the `Edit > Undo` menu item or clicking the undo taskbar icon. This will restore the value before the last edit.
@@ -43,7 +43,7 @@ Applying Identity Attributes
 * The purpose of Identity Attribute Template files is to make the same changes to multiple files simultaneously. This can be the insertion of the same value for each file, the removal of values for each file, or other actions specified by special keywords. Only certain elements in the file attributes section of the header can be modified by use of a template. In the current version this includes the Local Patient ID, Local Recording ID, and Start Date of Recording.
 
 * The Identity Template editing interface appears as a new tab in the Data Workspace when a new template file is being created or an existing file is being edited.
-![EDF Identity Attributes Template](https://sleepdata.org/tools/edf-editor-and-translator/images/edf-identity-template.png)
+![EDF Identity Attributes Template](https://sleepdata.org/image/5bPyEe)
 
 * For each field in the template, the user can either specify a value or can select from one of several key words. If the first option is selected and text is supplied, that same text will be written to that field in each file when the template is applied. The use of keywords gives the user more flexibility in specifying a template
 
