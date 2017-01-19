@@ -102,16 +102,16 @@ EDF Validation Tool can be invoked by selecting the menu item Tools >> Find EDF 
 |:-------------------|:----------------------------------------------------------------------------------|
 | Explanations	     | [Refer to validation rule # O.3]                                                  |
 
-Field Values not in allowable range
-![](https://sleepdata.org/tools/edf-editor-and-translator/images/value-out-of-range.png)
+**Field Values not in allowable range**
+![](https://sleepdata.org/image/OlKL9b)
 
 
 | Error Messages	   |[Row: 12, Col: 6] Signal Header: Digital integer should be in the range of [-32768, 32767] <br> [Row: 12, Col: 7] Signal Header: Digital integer should be in the range of [-32768, 32767] |
 |:-------------------|:----------------------------------------------------------------------------------|
 | Explanations	     | [Refer to validation rule # P.3 & Q.3]                                            | 
 
-Digital Minimum and Maximum cannot be equal
-![](https://sleepdata.org/tools/edf-editor-and-translator/images/dig-min-max-equal.png)
+**Digital Minimum and Maximum cannot be equal**
+![](https://sleepdata.org/image/2bwq9n)
 
 
 | Error Messages	   |[Row: 12, Col: 7] Signal Header: Digital maximum cannot equal to digital minimum   |
@@ -123,13 +123,13 @@ Digital Minimum and Maximum cannot be equal
 ### Launching “Fix EDF Header Errors” inside EDF-Editor.
 * It can be invoked by selecting the menu item Tools >> Fix EDF Header Errors icon.
 
-Fix EDF Validation Errors
-![](https://sleepdata.org/tools/edf-editor-and-translator/images/select-fix-errors.png)
+**Fix EDF Validation Errors**
+![](https://sleepdata.org/image/Zeggje)
 
 ### Parameter Settings for EDF Error Fix Component
 * User specify what kind of errors and which EDF files should be fixed using the Error Fix Component.
 * Having parameters set, user click the button ‘Apply Error-fixes’ to correct errors in the selected EDF files. A complete list of error-fix messages will be recorded into the log file.
 * “Swap Physical Max/min” will swap 'Physical maximum' and 'Physical minimum' for negative amplifier gain scenario. In this case, the physical maximum is smaller than physical minimum. http://www.edfplus.info/specs/edfplus.html [item 5].
 
-Parameter Selection for EDF Error Fix Component
-![](https://sleepdata.org/tools/edf-editor-and-translator/images/parameters-for-fix.png)
+**Parameter Selection for EDF Error Fix Component**
+![](https://sleepdata.org/image/wbm3Bn)
