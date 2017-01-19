@@ -6,8 +6,8 @@
 
 * Signal attributes are displayed as a grid with the channels as rows and the attributes as columns. The width of columns can be adjusted by clicking and dragging the column heading boundaries.
 
-EDF Signal Attributes
-![](https://sleepdata.org/tools/edf-editor-and-translator/images/edf-signal.png)
+**EDF Signal Attributes**
+![](https://sleepdata.org/image/Rn1gob)
 
 ### Edit Signal Attributes
 
@@ -20,8 +20,8 @@ EDF Signal Attributes
   * A currently open template file can be selected from the list, or the user can browse for an existing template file. The files to which the template will be applied can be configured by selecting and deselecting individual files.
   * Because the application of a template edits every selected file, it is important that these templates be properly configured (see [[#EDFHeader: Configuring Signal Attribute Templates]]).
 
-Applying Signal Attributes
-![](https://sleepdata.org/tools/edf-editor-and-translator/images/edf-apply-signal.png)
+**Applying Signal Attributes**
+![](https://sleepdata.org/image/yb68Mn)
 
 
 3. Undo Changes
@@ -45,8 +45,8 @@ The current version of the EDF Editor now contains an additional column for a co
 
 Signal Template files are ASCII-based files saved with the extension `.esa` (EDF Signal Attributes).
 
-EDF Signal Attributes Template
-![](https://sleepdata.org/tools/edf-editor-and-translator/images/edf-signal-template.png)
+**EDF Signal Attributes Template**
+![](https://sleepdata.org/image/Dl8DJl)
 
 1. Open Existing Template
   * An existing template file can be selected for editing by selecting the `Template > Open Signal Template` menu item and browsing for the appropriate file on the disk.
@@ -62,8 +62,8 @@ EDF Signal Attributes Template
 
 ### EDFHeader: Transducer Label Expression Builder
 
-Transducer Label Expression Builder
-![](https://sleepdata.org/tools/edf-editor-and-translator/images/edf-transducer.png)
+**Transducer Label Expression Builder**
+![](https://sleepdata.org/image/We9mXe)
 
 The Transducer Type field will be used to hold a standardized signal type name, which is a combination of a procedure, a device, a location (when applicable), and a reference location (when applicable). To facilitate creating these standard signal types, a Create Transducer Label expression builder has been built into the editor. The builder is launched by clicking on the Transducer Type field in the Signal Attributes grid.
 
