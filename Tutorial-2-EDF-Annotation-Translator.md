@@ -36,7 +36,7 @@ This Annotation translator supports annotation files from four vendors:
 
 ### Translation Workflow 
 
-Canonical Data Dictionary (CDD) helps resolve semantic heterogeneity in signal data annotations provided by different vendors. Sleep data annotations are classified into event groups such as respiratory, staging, arousal, cardiac and limb movement. However, the semantics of these terms are different across vendors. For example Compumedics classifies the staging events as SLEEP-S0, SLEEP-S1, SLEEP-S2, SLEEP-S3, SLEEP-S4, SLEEP-REM, and SLEEP-UNSCORED, whereas Embla classifes these events as 0-6 sleep stages, '5' represents Rapid Eye Movement, '6' represents time spent in movement
+Canonical Data Dictionary (CDD) helps resolve semantic heterogeneity in signal data annotations provided by different vendors. Sleep data annotations are classified into event groups such as respiratory, staging, arousal, cardiac and limb movement. However, the semantics of these terms are different across vendors. For example Embla classifies the staging events as SLEEP-S0, SLEEP-S1, SLEEP-S2, SLEEP-S3, SLEEP-S4, SLEEP-REM, and SLEEP-UNSCORED, whereas Compumedics classifes these events as 0-6 sleep stages, '5' represents Rapid Eye Movement, '6' represents time spent in movement
 
 The annotation translator tool provides mapping files to configure mapping of vendor-specific events to the CDD terminology. Compumedics and Embla vendor mappings to CDD are shown below.
 
@@ -174,7 +174,7 @@ Users specify where the vendor-specific mapping file, and EDF, Annotation, Stage
 **Selection of Vendor Format**
 ![](https://sleepdata.org/image/5eD82e)
 
-2. Having chosen a vendor, all other fields are enabled to fill with. Users are asked to specify the location of  vendor-specific mapping file, and input directories of EDF, Annotation and Stage files, respecively. All EDF files contained in the chosen folder and its nested sub-folders will be shown on the box of 'List of EDF files'.  Note that, the EDF-Translator assumes that the Annotation and Stage files  corresponding to EDF files should have the exactly same file name and sub-folder path as EDF files but different extensions. Note that the field of 'input-directory of Stage files' is enabled only if user select Respironics as vendor from the dropdown list.
+2. Having chosen a vendor, all other fields are enabled to fill with. Users are asked to specify the location of  vendor-specific mapping file, and input directories of EDF, Annotation and Stage files, respecively. All EDF files contained in the chosen folder and its nested sub-folders will be shown on the box of 'List of EDF files'.  Note that, the EDF-Translator assumes that the Annotation and Stage files corresponding to EDF files should have the exact same file name and sub-folder path as EDF files but different extensions. Note that the field of 'input-directory of Stage files' is enabled only if user select Respironics as vendor from the dropdown list.
 
 **Selection of Input Parameters**
 ![](https://sleepdata.org/image/dbZVWb)
