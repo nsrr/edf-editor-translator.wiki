@@ -56,7 +56,7 @@ Compumedics uses XML for annotation file format that includes five sections:
     </ScoredEvents>
   ```
 
-* Sleep stages: hypnogram is broken into periods of 30 seconds (epoch). 0 is wake stage, 1-4: sleep stage 1-4 and 5 is REM sleep
+* Sleep stages: hypnogram is broken into periods of 30 seconds (epoch). 0 is wake stage, 1-4: sleep stage 1-4 and 5 is REM sleep. 9 is Active.
 
   ```
     <SleepStage>0</SleepStage>
